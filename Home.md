@@ -1,6 +1,6 @@
 # Parcial 2 de automatización y control de procesos.
 
-*Isaac Herrera Yepes, Nicolas Canchon,Laura mayork y Sebastian Rivera*
+*Isaac Herrera, Nicolás Canchón, Laura Mayorga y Sebastián Rivera*
 
 ## Introducción 
 
@@ -10,7 +10,7 @@ Teniendo esto en cuenta se ha desarrollado la implementación de la automatizaci
 
 ## Proceso a automatizar: 
 
-Unos operarios reciben contenedores  con las  cosechas.  Seguido,  los  operarios colocan las mandarinas con  calidad  de  exportación  (sin manchas,  grandes) sobre  una primera banda  transportadora. Otros  operarios recogenlas mandarinasde  laprimerabanda y las empacandentro de cajas, de a 50 mandarinascada una. Las cajas(vacías)están dispuestas sobre una  segunda banda  transportadora,activada  de  forma  manual por  un  operarioa  medida  que  se  van llenandolascajas,para su posterior alistamiento y despacho. Las mandarinasque no son de exportación, pasan por un proceso similarpara el consumo local. Con la automatización, se busca aumentar la producción con calidad de exportación a 100 cajas diarias.
+Unos operarios reciben contenedores  con las  cosechas.  Seguido,  los  operarios colocan las mandarinas con  calidad  de  exportación  (sin manchas,  grandes) sobre  una primera banda  transportadora. Otros  operarios recogen las mandarinas de  la primera banda y las empacan dentro de cajas, de a 50 mandarinas cada una. Las cajas(vacías)están dispuestas sobre una  segunda banda  transportadora activada  de  forma  manual por  un  operario a  medida  que  se  van llenando las cajas para su posterior alistamiento y despacho. Las mandarinas que no son de exportación, pasan por un proceso similar para el consumo local. Con la automatización, se busca aumentar la producción con calidad de exportación a 100 cajas diarias.
 
 
 ## Requerimientos del proyecto:
@@ -53,12 +53,12 @@ Unos operarios reciben contenedores  con las  cosechas.  Seguido,  los  operario
 
 Los siguientes pasos se llevaron a cabo para implementar el diseño de la solución:
 
-1.	Identifiación de entradas, salidas y variables internas:
+1.	Identificación de entradas, salidas y variables internas:
 
 
 ![](https://github.com/IsaacHeYe704/Parcial2Automatizacion_mandarinas/blob/4e4aa3a7967416839cf74f4bc5ce2e802b1f39ec/diagramas/diagrama%20de%20variables.png)
 
-2.	Diseño del diagrama de estados para indentificar los estados de las entradas y salidas del proceso:
+2.	Diseño del diagrama de estados para identificar los estados de las entradas y salidas del proceso:
 
 ![](https://github.com/IsaacHeYe704/Parcial2Automatizacion_mandarinas/blob/4e4aa3a7967416839cf74f4bc5ce2e802b1f39ec/diagramas/diagramaDeEstados.png)
 
@@ -80,18 +80,18 @@ Los siguientes pasos se llevaron a cabo para implementar el diseño de la soluci
 **Diseño del sistema PLC: **
 
 
-4. Diseño del diagrama de las conecciones electricas
+4. Diseño del diagrama de las conexiones eléctricas
 
 
 
 
  
 
-5.	Prototipo fisico: 
+5.	Prototipo físico: 
 
 1. Diseño del prototipo:
 ![](https://github.com/IsaacHeYe704/Parcial2Automatizacion_mandarinas/blob/5258edc953820a30b719c742234fdef8f2a61413/diagramas/WhatsApp%20Image%202023-04-08%20at%206.54.31%20PM.jpeg)
 
 
-[![Watch the video](https://img.youtube.com/vi/T-D1KVIuvjA/maxresdefault.jpg)](https://youtu.be/T-D1KVIuvjA)
+[![Watch the video](https://img.youtube.com/vi/T-D1KVIuvjA/maxresdefault.jpg)](https://youtu.be/DuqHSRfgPUI)
 [![Texto alternativo](ruta/al/video.png)](ruta/al/video.mp4)
