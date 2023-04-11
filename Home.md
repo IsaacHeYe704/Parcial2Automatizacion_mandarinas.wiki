@@ -24,22 +24,22 @@ unos operarios reciben contenedores  con las  cosechas.  Seguido,  los  operario
 
 |Identificación del requerimiento funcional|RF-2|
 |------------------------------------------|----|
-|Nombre|Banda transportadora contador|
-|Características|El sistema debe contar con una banda transportadora.|
-|Descripción|Se requiere una banda transportadora para trasladar las mandarinas desde la zona de recepción hasta la zona de empaque..|
+|Nombre|Banda transportadora contador.|
+|Características|El sistema debe contar con dos bandas transportadoras.|
+|Descripción|Se requieren dos banda transportadora para trasladar las mandarinas desde la zona de recepción hasta la zona de empaque y una que mueva la caja de la zona de empaque para traer una caja vacía.|
 |Prioridad|Alta.|
 
 |Identificación del requerimiento funcional|RF-3|
 |------------------------------------------|----|
-|Nombre|Sistema de conteo|
-|Características|El sistema debe contar las mandarinas en la caja ctual|
-|Descripción| Se necesita un sistema de empaque automático que permita empacar las mandarinas en cajas de forma eficiente y precisa. |
+|Nombre|Sistema de conteo.|
+|Características|El sistema debe contar las mandarinas en la caja actual.|
+|Descripción| Se necesita un sistema de empaque automático que permita empacar un numero exacto de mandarinas por caja. |
 |Prioridad|Alta.|
 
 |Identificación del requerimiento funcional|RF-4|
 |------------------------------------------|----|
-|Nombre|Sistema de activación de banda transportadora|
-|Descripción|Se necesita un sistema para activar la banda transportadora de las mandarinas para pasar a su conteo |
+|Nombre|Sistema de activación de banda transportadora.|
+|Descripción|Se necesita un sistema para activar la banda transportadora de las mandarinas para transportarlas a la zona de empaque que se detenga cuando la otra banda se active.|
 |Prioridad|Alta.|
 
 |Identificación del requerimiento funcional|RF-5|
