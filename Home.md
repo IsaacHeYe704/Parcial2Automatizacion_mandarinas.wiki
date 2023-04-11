@@ -56,7 +56,7 @@ Los siguientes pasos se llevaron a cabo para implementar el diseño de la soluci
 1.	Identifiación de entradas, salidas y variables internas:
 
 
-[[diagramas/diagrama de variables.png]]
+![](https://github.com/IsaacHeYe704/Parcial2Automatizacion_mandarinas/blob/4e4aa3a7967416839cf74f4bc5ce2e802b1f39ec/diagramas/diagrama%20de%20variables.png)
 
 2.	Diseño del diagrama de estados para indentificar los estados de las entradas y salidas del proceso:
 
