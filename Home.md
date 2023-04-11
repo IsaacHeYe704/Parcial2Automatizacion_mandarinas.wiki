@@ -60,7 +60,7 @@ Los siguientes pasos se llevaron a cabo para implementar el diseño de la soluci
 
 2.	Diseño del diagrama de estados para indentificar los estados de las entradas y salidas del proceso:
 
-![Diagrama de estados](/diagramas/diagramaDeEstados.png)
+[![Diagrama de estados](/diagramas/diagramaDeEstados.png)](https://github.com/IsaacHeYe704/Parcial2Automatizacion_mandarinas/blob/4e4aa3a7967416839cf74f4bc5ce2e802b1f39ec/diagramas/diagramaDeEstados.png)
 
 3. diseño de la logica lader
 
