@@ -92,5 +92,6 @@ Los siguientes pasos se llevaron a cabo para implementar el diseño de la soluci
 1. Diseño del prototipo:
 ![](https://github.com/IsaacHeYe704/Parcial2Automatizacion_mandarinas/blob/5258edc953820a30b719c742234fdef8f2a61413/diagramas/WhatsApp%20Image%202023-04-08%20at%206.54.31%20PM.jpeg)
 
+5.2 Video del funcionamiento-.
 
 [![Watch the video](https://github.com/IsaacHeYe704/Parcial2Automatizacion_mandarinas/blob/b01463c335bed146a7244f77323df0398248eff0/ModeloFisico.jpeg)](https://www.youtube.com/watch?v=DuqHSRfgPUI)
