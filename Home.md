@@ -94,4 +94,3 @@ Los siguientes pasos se llevaron a cabo para implementar el diseño de la soluci
 
 
 [![Watch the video](https://github.com/IsaacHeYe704/Parcial2Automatizacion_mandarinas/blob/b01463c335bed146a7244f77323df0398248eff0/ModeloFisico.jpeg)](https://www.youtube.com/watch?v=DuqHSRfgPUI)
-[![Texto alternativo](ruta/al/video.png)](ruta/al/video.mp4)
