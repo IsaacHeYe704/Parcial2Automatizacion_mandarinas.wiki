@@ -6,11 +6,11 @@
 
 La automatización de procesos se ha convertido en una herramienta clave para aumentar la eficiencia y la productividad en todo tipo de organizaciones. Esta tecnología consiste en la aplicación de software y hardware para realizar tareas repetitivas y monótonas de forma autónoma, lo que permite que los empleados se centren en tareas de mayor valor agregado y creatividad. La automatización de procesos puede utilizarse en diversas áreas, desde la fabricación hasta la atención al cliente, pasando por la gestión de recursos humanos y finanzas. Gracias a sus beneficios, cada vez son más las empresas que están implementando esta tecnología en sus procesos, con el objetivo de mejorar su competitividad y adaptarse a un entorno cada vez más digitalizado.
 
-Teniendo esto encuenta se ha desarrollado la implementación de la automatización del proceso de empaque de mandarinas de exportación para la empresa Fruver1A S.A.
+Teniendo esto en cuenta se ha desarrollado la implementación de la automatización del proceso de empaque de mandarinas de exportación para la empresa Fruver1A S.A.
 
 ## Proceso a automatizar: 
 
-unos operarios reciben contenedores  con las  cosechas.  Seguido,  los  operarios colocan lasmandarinascon  calidad  de  exportación  (sin manchas,  grandes)sobre  una primera banda  transportadora.Otros  operarios recogenlas mandarinasde  laprimerabanda y las empacandentro de cajas, de a 50 mandarinascada una. Las cajas(vacías)están dispuestassobre una  segunda banda  transportadora,activada  de  forma  manual por  un  operarioa  medida  que  se  van llenandolascajas,para su posterior alistamiento y despacho. Las mandarinasque no son de exportación, pasan por un proceso similarpara el consumo local. Con la automatización, se busca aumentar la producción con calidad de exportación a 100 cajas diarias.
+Unos operarios reciben contenedores  con las  cosechas.  Seguido,  los  operarios colocan las mandarinas con  calidad  de  exportación  (sin manchas,  grandes) sobre  una primera banda  transportadora. Otros  operarios recogenlas mandarinasde  laprimerabanda y las empacandentro de cajas, de a 50 mandarinascada una. Las cajas(vacías)están dispuestas sobre una  segunda banda  transportadora,activada  de  forma  manual por  un  operarioa  medida  que  se  van llenandolascajas,para su posterior alistamiento y despacho. Las mandarinasque no son de exportación, pasan por un proceso similarpara el consumo local. Con la automatización, se busca aumentar la producción con calidad de exportación a 100 cajas diarias.
 
 
 ## Requerimientos del proyecto:
