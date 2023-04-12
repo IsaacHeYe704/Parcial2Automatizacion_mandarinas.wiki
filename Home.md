@@ -77,7 +77,7 @@ En el siguiente link se encuentra el código de codesys y su respectiva document
 [documentación codesys](https://github.com/IsaacHeYe704/Parcial2Automatizacion_mandarinas/blob/b690ff967209b5dd5fd957d5c220edb168005fb6/Documentaci%C3%B3n/documentacionCodeSys.pdf)
 
  Se realizo una simulación del proceso basado en timers que se puede visualizar en el siguiente video:
-[![Watch the video](https://github.com/IsaacHeYe704/Parcial2Automatizacion_mandarinas/blob/b2b0fe5f8b506c1dd51c1d21e23312327788b060/Hmi.png)](https://www.youtube.com/watch?v=1ccf6BKntxw&ab_channel=IsaacHerrera)
+[![Watch the video](https://github.com/IsaacHeYe704/Parcial2Automatizacion_mandarinas/blob/fdf5f933184604d0d2c71bbf330738f46dc190ea/imagenes/Hmi.png)](https://www.youtube.com/watch?v=1ccf6BKntxw&ab_channel=IsaacHerrera)
 
 
    
