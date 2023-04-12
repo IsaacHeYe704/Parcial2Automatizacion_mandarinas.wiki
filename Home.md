@@ -51,7 +51,9 @@ Unos operarios reciben contenedores  con las  cosechas.  Seguido,  los  operario
 ## Acta de reunion y evaluacion:
 a continuación se puede acceder a las actas detalladas de las reuniones que se llevaron acabo:
 [Acta de reunion](https://github.com/IsaacHeYe704/Parcial2Automatizacion_mandarinas/blob/161c16feb0fb8e0144252cf61bd721b63e405ae5/Actas%20de%20reuniones/Acta%20de%20Reuni%C3%B3n.pdf)
+
 [Acta de evaluación](https://github.com/IsaacHeYe704/Parcial2Automatizacion_mandarinas/blob/161c16feb0fb8e0144252cf61bd721b63e405ae5/Actas%20de%20reuniones/Acta%20de%20evaluaci%C3%B3n.pdf)
+
 ## Etapas del diseño
 
 
