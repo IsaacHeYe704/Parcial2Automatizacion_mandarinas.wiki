@@ -83,7 +83,7 @@ En el siguiente link se encuentra el código de codesys y su respectiva document
    
 
 
-**Diseño del sistema PLC: **
+**Diseño del sistema PLC:**
 
 
 4. Diseño del diagrama de las conexiones eléctricas
