@@ -125,7 +125,7 @@ De igual manera se programo el sistema en la plataforma OpenPLC siguiendo el mis
 
 [Proyecto OpenPLC.](https://github.com/IsaacHeYe704/Parcial2Automatizacion_mandarinas/tree/main/codigos/openPLCCodeProject)
 
-[Documentación OpenPLC.](https://github.com/IsaacHeYe704/Parcial2Automatizacion_mandarinas/blob/472da103f2fc9f82b025934e5e253474fad5658f/Documentaci%C3%B3n/documentacionOpenPLC.pdf)
+[Documentación OpenPLC.](https://github.com/IsaacHeYe704/Parcial2Automatizacion_mandarinas/blob/44bc7e7cca3cad27aaca8e51943104afab54984d/Documentaci%C3%B3n_codigo/documentacionOpenPLC.pdf)
 
 ### **5.	Prototipo físico**
 
