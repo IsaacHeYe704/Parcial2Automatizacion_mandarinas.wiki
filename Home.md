@@ -76,7 +76,7 @@ Los siguientes pasos se llevaron a cabo para implementar el diseño de la soluci
 
 
 4. Diseño del diagrama de las conexiones eléctricas
-
+![Diagrama conexiones eléctricas](https://github.com/IsaacHeYe704/Parcial2Automatizacion_mandarinas/blob/bbb3fa1c98d899257d8b9c33345c14d39f3f9c3e/DiagramaCirdcuito.drawio.png)
 
 
 
