@@ -70,7 +70,7 @@ Los siguientes pasos se llevaron a cabo para implementar el diseño de la soluci
 ![](https://github.com/IsaacHeYe704/Parcial2Automatizacion_mandarinas/blob/4e4aa3a7967416839cf74f4bc5ce2e802b1f39ec/diagramas/diagramaDeEstados.png)
 
  
-**Diseño del sistema en CODESYS:**
+3. Diseño del sistema en CODESYS:
 
 En el siguiente link se encuentra el código de codesys y su respectiva documentación: 
 
@@ -83,13 +83,16 @@ En el siguiente link se encuentra el código de codesys y su respectiva document
    
 
 
-**Diseño del sistema PLC:**
 
 
-4. Diseño del diagrama de las conexiones eléctricas
+
+4. Diseño del sistema PLC: 
+
+4.1 Diseño del diagrama de las conexiones eléctricas:
+
 ![Diagrama conexiones eléctricas](https://github.com/IsaacHeYe704/Parcial2Automatizacion_mandarinas/blob/bbb3fa1c98d899257d8b9c33345c14d39f3f9c3e/DiagramaCirdcuito.drawio.png)
 
-
+4.2 Documentación y código Openplc: 
 
  
 
@@ -99,5 +102,5 @@ En el siguiente link se encuentra el código de codesys y su respectiva document
 ![](https://github.com/IsaacHeYe704/Parcial2Automatizacion_mandarinas/blob/5258edc953820a30b719c742234fdef8f2a61413/diagramas/WhatsApp%20Image%202023-04-08%20at%206.54.31%20PM.jpeg)
 
 5.2 Video del funcionamiento-.
-Acontinuación se evidencia la funcionalidad del prototipo fisico en video:
+A continuación se evidencia la funcionalidad del prototipo físico en video:
 [![Watch the video](https://github.com/IsaacHeYe704/Parcial2Automatizacion_mandarinas/blob/b01463c335bed146a7244f77323df0398248eff0/ModeloFisico.jpeg)](https://www.youtube.com/watch?v=DuqHSRfgPUI)
