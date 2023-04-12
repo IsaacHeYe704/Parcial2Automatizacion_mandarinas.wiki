@@ -101,6 +101,8 @@ En el siguiente link se encuentra el código de codesys y su respectiva document
 5.1. Diseño del prototipo:
 ![](https://github.com/IsaacHeYe704/Parcial2Automatizacion_mandarinas/blob/5258edc953820a30b719c742234fdef8f2a61413/diagramas/WhatsApp%20Image%202023-04-08%20at%206.54.31%20PM.jpeg)
 
-5.2 Video del funcionamiento-.
+5.2 Video del funcionamiento:
+
 A continuación se evidencia la funcionalidad del prototipo físico en video:
-[![Watch the video](https://github.com/IsaacHeYe704/Parcial2Automatizacion_mandarinas/blob/b01463c335bed146a7244f77323df0398248eff0/ModeloFisico.jpeg)](https://www.youtube.com/watch?v=DuqHSRfgPUI)
+
+[![Watch the video](https://github.com/IsaacHeYe704/Parcial2Automatizacion_mandarinas/blob/fdf5f933184604d0d2c71bbf330738f46dc190ea/imagenes/ModeloFisico.jpeg)](https://www.youtube.com/watch?v=DuqHSRfgPUI)
