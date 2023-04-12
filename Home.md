@@ -90,9 +90,7 @@ Los siguientes pasos se llevaron a cabo para implementar el diseño de la soluci
 
 A continuación se muestran las diferentes entradas, salidas y variables usadas en la construcción del sistema y sus respectivas características y el uso que se les da.
 
-<center>
 ![](https://github.com/IsaacHeYe704/Parcial2Automatizacion_mandarinas/blob/4e4aa3a7967416839cf74f4bc5ce2e802b1f39ec/diagramas/diagrama%20de%20variables.png)
-<!center>
 
 ### **2.	Diseño del diagrama de estados**
 
@@ -113,7 +111,7 @@ La información presentada por la HMI tiene como objetivo lograr que a través d
 
 [![Watch the video](https://github.com/IsaacHeYe704/Parcial2Automatizacion_mandarinas/blob/fdf5f933184604d0d2c71bbf330738f46dc190ea/imagenes/Hmi.png)](https://www.youtube.com/watch?v=1ccf6BKntxw&ab_channel=IsaacHerrera)
   
-**### 4. Diseño del sistema PLC** 
+### **4. Diseño del sistema PLC**
 
 _4.1 Diseño del diagrama de las conexiones eléctricas_
 
@@ -121,21 +119,20 @@ Para la realización del código en OpenPLC se realiza en primer lugar un diagra
 
 ![Diagrama conexiones eléctricas](https://github.com/IsaacHeYe704/Parcial2Automatizacion_mandarinas/blob/bbb3fa1c98d899257d8b9c33345c14d39f3f9c3e/DiagramaCirdcuito.drawio.png)
 
-4.2 Documentación y código OpenPLC: 
+_4.2 Documentación y código OpenPLC: _
 
-En el siguiente link se encuentra el código de OpenPLC y su respectiva documentación:
+De igual manera se programo el sistema en la plataforma OpenPLC siguiendo el mismo lenguaje, donde a partir del diagrama mostrado anteriormente se definieron entradas y salidas correspondientes a actuadores como sensores, botones, motores e indicadores lumínicos. Esto ha permitido el posterior uso de el microcontrolador Arduino UNO como PLC usando la lógica programada y el cual estará conectado a los diferentes componentes electrónicos físicos. En los links que se encuentran a continuación se puede consultar el código y la documentación de lo realizado en OpenPLC.
 
-[Proyecto OpenPLC](https://github.com/IsaacHeYe704/Parcial2Automatizacion_mandarinas/tree/main/codigos/openPLCCodeProject)
+[Proyecto OpenPLC.](https://github.com/IsaacHeYe704/Parcial2Automatizacion_mandarinas/tree/main/codigos/openPLCCodeProject)
 
-[Documentación OpenPLC](https://github.com/IsaacHeYe704/Parcial2Automatizacion_mandarinas/blob/472da103f2fc9f82b025934e5e253474fad5658f/Documentaci%C3%B3n/documentacionOpenPLC.pdf)
- 
+[Documentación OpenPLC.](https://github.com/IsaacHeYe704/Parcial2Automatizacion_mandarinas/blob/472da103f2fc9f82b025934e5e253474fad5658f/Documentaci%C3%B3n/documentacionOpenPLC.pdf)
 
-5.	Prototipo físico: 
+**### 5.	Prototipo físico: **
 
-5.1. Diseño del prototipo:
+_5.1. Diseño del prototipo:_
 ![](https://github.com/IsaacHeYe704/Parcial2Automatizacion_mandarinas/blob/5258edc953820a30b719c742234fdef8f2a61413/diagramas/WhatsApp%20Image%202023-04-08%20at%206.54.31%20PM.jpeg)
 
-5.2 Video del funcionamiento:
+_5.2 Video del funcionamiento:_
 
 A continuación se evidencia la funcionalidad del prototipo físico en video:
 
