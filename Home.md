@@ -90,7 +90,9 @@ Los siguientes pasos se llevaron a cabo para implementar el diseño de la soluci
 
 A continuación se muestran las diferentes entradas, salidas y variables usadas en la construcción del sistema y sus respectivas características y el uso que se les da.
 
+<center>
 ![](https://github.com/IsaacHeYe704/Parcial2Automatizacion_mandarinas/blob/4e4aa3a7967416839cf74f4bc5ce2e802b1f39ec/diagramas/diagrama%20de%20variables.png)
+<!center>
 
 ### **2.	Diseño del diagrama de estados**
 
