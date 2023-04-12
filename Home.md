@@ -1,6 +1,6 @@
 # Parcial 2 Automatización y control de procesos.
 
-##Equipo de trabajo
+## Equipo de trabajo
 
 * Juan Nicolás Canchón Medina
 * Isaac Herrera Yepes
