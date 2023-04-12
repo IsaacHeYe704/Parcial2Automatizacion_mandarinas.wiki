@@ -69,9 +69,9 @@ Los siguientes pasos se llevaron a cabo para implementar el diseño de la soluci
 
 ![](https://github.com/IsaacHeYe704/Parcial2Automatizacion_mandarinas/blob/4e4aa3a7967416839cf74f4bc5ce2e802b1f39ec/diagramas/diagramaDeEstados.png)
 
-3. diseño de la logica lader
  
 **Diseño del sistema en CODESYS:**
+
 En el siguiente link se encuentra el código de codesys y su respectiva documentación: 
 
 [documentación codesys](https://github.com/IsaacHeYe704/Parcial2Automatizacion_mandarinas/blob/b690ff967209b5dd5fd957d5c220edb168005fb6/Documentaci%C3%B3n/documentacionCodeSys.pdf)
