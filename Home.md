@@ -23,6 +23,7 @@ Unos operarios reciben contenedores  con las  cosechas.  Seguido,  los  operario
 A partir del proceso anteriormente descrito y la problemática planteada por Fruver1A S.A. Se realiza el levantamiento de requerimientos, donde se expresan los principales puntos a tener en cuenta a la hora de proponer una solución y diseñar el prototipo.
 
 * **Requerimiento funcional 1**
+
 |Identificación del requerimiento funcional|RF-1|
 |------------------------------------------|----|
 |Nombre|Automatización del proceso.|
@@ -31,6 +32,7 @@ A partir del proceso anteriormente descrito y la problemática planteada por Fru
 |Prioridad|Alta.|
 
 * **Requerimiento funcional 2**
+
 |Identificación del requerimiento funcional|RF-2|
 |------------------------------------------|----|
 |Nombre|Banda transportadora contador.|
@@ -39,6 +41,7 @@ A partir del proceso anteriormente descrito y la problemática planteada por Fru
 |Prioridad|Alta.|
 
 * **Requerimiento funcional 3**
+
 |Identificación del requerimiento funcional|RF-3|
 |------------------------------------------|----|
 |Nombre|Sistema de conteo.|
@@ -47,6 +50,7 @@ A partir del proceso anteriormente descrito y la problemática planteada por Fru
 |Prioridad|Alta.|
 
 * **Requerimiento funcional 4**
+
 |Identificación del requerimiento funcional|RF-4|
 |------------------------------------------|----|
 |Nombre|Meta de producción.|
@@ -55,6 +59,7 @@ A partir del proceso anteriormente descrito y la problemática planteada por Fru
 |Prioridad|Alta.|
 
 * **Requerimiento funcional 5**
+
 |Identificación del requerimiento funcional|RF-5|
 |------------------------------------------|----|
 |Nombre|Sistema de activación de banda transportadora.|
@@ -62,6 +67,7 @@ A partir del proceso anteriormente descrito y la problemática planteada por Fru
 |Prioridad|Alta.|
 
 * **Requerimiento funcional 6**
+
 |Identificación del requerimiento funcional|RF-6|
 |------------------------------------------|----|
 |Nombre|Funcionamiento seguro e inmediato|
