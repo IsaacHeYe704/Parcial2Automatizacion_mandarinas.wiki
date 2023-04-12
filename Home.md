@@ -100,7 +100,7 @@ En el siguiente link se encuentra el código de OpenPLC y su respectiva document
 
 [Proyecto OpenPLC](https://github.com/IsaacHeYe704/Parcial2Automatizacion_mandarinas/tree/main/codigos/openPLCCodeProject)
 
-[documentación OpenPLC](Documentación/documentacionOpenPLC.pdf)
+[Documentación OpenPLC](https://github.com/IsaacHeYe704/Parcial2Automatizacion_mandarinas/blob/472da103f2fc9f82b025934e5e253474fad5658f/Documentaci%C3%B3n/documentacionOpenPLC.pdf)
  
 
 5.	Prototipo físico: 
