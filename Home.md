@@ -119,7 +119,7 @@ Para la realización del código en OpenPLC se realiza en primer lugar un diagra
 
 ![Diagrama conexiones eléctricas](https://github.com/IsaacHeYe704/Parcial2Automatizacion_mandarinas/blob/bbb3fa1c98d899257d8b9c33345c14d39f3f9c3e/DiagramaCirdcuito.drawio.png)
 
-_4.2 Documentación y código OpenPLC: _
+_4.2 Documentación y código OpenPLC_
 
 De igual manera se programo el sistema en la plataforma OpenPLC siguiendo el mismo lenguaje, donde a partir del diagrama mostrado anteriormente se definieron entradas y salidas correspondientes a actuadores como sensores, botones, motores e indicadores lumínicos. Esto ha permitido el posterior uso de el microcontrolador Arduino UNO como PLC usando la lógica programada y el cual estará conectado a los diferentes componentes electrónicos físicos. En los links que se encuentran a continuación se puede consultar el código y la documentación de lo realizado en OpenPLC.
 
@@ -127,21 +127,20 @@ De igual manera se programo el sistema en la plataforma OpenPLC siguiendo el mis
 
 [Documentación OpenPLC.](https://github.com/IsaacHeYe704/Parcial2Automatizacion_mandarinas/blob/472da103f2fc9f82b025934e5e253474fad5658f/Documentaci%C3%B3n/documentacionOpenPLC.pdf)
 
-**### 5.	Prototipo físico: **
+###** 5.	Prototipo físico**
 
-_5.1. Diseño del prototipo:_
+El prototipo se construyo mediante la utilización de materiales como Arduino UNO que cumple el rol de un PLC, motorreductores los cuales mueven las bandas transportadoras, leds usados como indicadores lumínicos, cableado y conectores, un sensor de distancia infrarrojo HW201 el cual gracias a la calibración de distancias mediante su potenciómetro envía una señal al PLC cuando detecta un objeto, entre otros materiales de papelería para la estructura. El prototipo se construyo para ejemplificar la automatización de las diferentes líneas y bandas del proceso de empaquetado de mandarinas. Además, cuenta con un panel de control o controlador con botones para el control de start, pausa y restart del sistema ademas de los indicadores lumínicos. 
+
+
+_5.1. Diseño del prototipo_
+
+Para la realización del prototipo en primer lugar se realizo un boceto del diseño que pensaba implementar, para así tener una base de lo que se piensa construir, a continuación se muestra una imagen del modelo planteado.
+
 ![](https://github.com/IsaacHeYe704/Parcial2Automatizacion_mandarinas/blob/5258edc953820a30b719c742234fdef8f2a61413/diagramas/WhatsApp%20Image%202023-04-08%20at%206.54.31%20PM.jpeg)
 
-_5.2 Video del funcionamiento:_
+_5.2 Video del funcionamiento_
 
-A continuación se evidencia la funcionalidad del prototipo físico en video:
+Después de la realización del proceso se procede a realizar la construcción del prototipo físico, la conexión del circuito y la unión de estos, a continuación se puede observar un video del funcionamiento de este.
 
 [![Watch the video](https://github.com/IsaacHeYe704/Parcial2Automatizacion_mandarinas/blob/fdf5f933184604d0d2c71bbf330738f46dc190ea/imagenes/ModeloFisico.jpeg)](https://www.youtube.com/watch?v=DuqHSRfgPUI)
 
-5.3 Materiales para la construcción:
-En la construcción del prototipo físico se hizo uso de:
-* **Arduino uno**, que cumple el rol de un PLC
-* **Sensor de distancia infrarrojo HW201**, el cual gracias a una calibración de distancias mediante su potenciómetro envía una señal al PLC para próximamente ser procesada
-* **Motorreductores**, los cuales mueven las bandas transportadoras
-* Elementos para la circuitería como resistores con diferentes resistencias, diodos led, SPDT switches y un integrado L293D.
-* Materiales de papelería para la construcción física del prototipo.
