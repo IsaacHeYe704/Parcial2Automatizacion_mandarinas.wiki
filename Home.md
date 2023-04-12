@@ -65,6 +65,7 @@ Los siguientes pasos se llevaron a cabo para implementar el diseño de la soluci
 3. diseño de la logica lader
  
 **Diseño del sistema en CODESYS:**
+En el siguiente link se encuentra el código de codesys y su respectiva documentación: [https://github.com/IsaacHeYe704/Parcial2Automatizacion_mandarinas/blob/b690ff967209b5dd5fd957d5c220edb168005fb6/Documentaci%C3%B3n/documentacionCodeSys.pdf](documentación codesys)
  Se realizo una simulación del proceso basado en timers que se puede visualizar en el siguiente video:
 [![Watch the video](https://github.com/IsaacHeYe704/Parcial2Automatizacion_mandarinas/blob/b2b0fe5f8b506c1dd51c1d21e23312327788b060/Hmi.png)](https://www.youtube.com/watch?v=1ccf6BKntxw&ab_channel=IsaacHerrera)
 
