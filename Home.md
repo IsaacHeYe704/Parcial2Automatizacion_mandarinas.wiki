@@ -71,19 +71,18 @@ A partir del proceso anteriormente descrito y la problemática planteada por Fru
 |Identificación del requerimiento funcional|RF-6|
 |------------------------------------------|----|
 |Nombre|Funcionamiento seguro e inmediato|
-|Descripción|El botón de pausa debe estar diseñado para detener el proceso de manera inmediata y segura ante cualquier contingencia o problema que se presente durante la producción |
+|Descripción|El botón de pausa debe estar diseñado para detener el proceso de manera inmediata y segura ante cualquier contingencia o problema que se presente durante la producción.|
 |Prioridad|Alta.|
 
-## Acta de reunión y evaluación:
+## Acta de reunión y evaluación
 
 Para la realización de la propuesta que da solución a la problemática, el equipo de trabajo realizó diferentes reuniones donde se evaluaron los requerimientos del proyecto, se asignaron roles y tareas a cada integrante y posteriormente se evaluó la realización de las mismas y los pasos a seguir según la retroalimentación dada, como soporte de esto se crearon dos actas que se pueden consultar en los siguiente enlaces.
 
-* [Acta de reunión](https://github.com/IsaacHeYe704/Parcial2Automatizacion_mandarinas/blob/161c16feb0fb8e0144252cf61bd721b63e405ae5/Actas%20de%20reuniones/Acta%20de%20Reuni%C3%B3n.pdf)
+* [Acta de reunión.](https://github.com/IsaacHeYe704/Parcial2Automatizacion_mandarinas/blob/161c16feb0fb8e0144252cf61bd721b63e405ae5/Actas%20de%20reuniones/Acta%20de%20Reuni%C3%B3n.pdf)
 
-* [Acta de evaluación](https://github.com/IsaacHeYe704/Parcial2Automatizacion_mandarinas/blob/161c16feb0fb8e0144252cf61bd721b63e405ae5/Actas%20de%20reuniones/Acta%20de%20evaluaci%C3%B3n.pdf)
+* [Acta de evaluación.](https://github.com/IsaacHeYe704/Parcial2Automatizacion_mandarinas/blob/161c16feb0fb8e0144252cf61bd721b63e405ae5/Actas%20de%20reuniones/Acta%20de%20evaluaci%C3%B3n.pdf)
 
 ## Etapas del diseño
-
 
 Los siguientes pasos se llevaron a cabo para implementar el diseño de la solución:
 
