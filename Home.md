@@ -99,9 +99,9 @@ A continuación se muestra el diagrama de estados propuesto para identificar los
 ![](https://github.com/IsaacHeYe704/Parcial2Automatizacion_mandarinas/blob/4e4aa3a7967416839cf74f4bc5ce2e802b1f39ec/diagramas/diagramaDeEstados.png)
 
  
-3. Diseño del sistema en CODESYS:
+### **3. Diseño del sistema en CODESYS:**
 
-En el siguiente link se encuentra el código de codesys y su respectiva documentación: 
+A partir de todo lo documentado anteriormente 
 
 [Proyecto Codesys](https://github.com/IsaacHeYe704/Parcial2Automatizacion_mandarinas/tree/main/codigos/codesysCodeProject)
 
