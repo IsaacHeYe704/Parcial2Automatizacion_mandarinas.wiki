@@ -113,3 +113,11 @@ En el siguiente link se encuentra el código de OpenPLC y su respectiva document
 A continuación se evidencia la funcionalidad del prototipo físico en video:
 
 [![Watch the video](https://github.com/IsaacHeYe704/Parcial2Automatizacion_mandarinas/blob/fdf5f933184604d0d2c71bbf330738f46dc190ea/imagenes/ModeloFisico.jpeg)](https://www.youtube.com/watch?v=DuqHSRfgPUI)
+
+5.3 Materiales para la construcción:
+En la construcción del prototipo físico se hizo uso de:
+* **Arduino uno**, que cumple el rol de un PLC
+* **Sensor de distancia infrarrojo HW201**, el cual gracias a una calibración de distancias mediante su potenciómetro envía una señal al PLC para próximamente ser procesada
+* **Motorreductores**, los cuales mueven las bandas transportadoras
+* Elementos para la circuitería como resistores con diferentes resistencias, diodos led, SPDT switches y un integrado L293D.
+* Materiales de papelería para la construcción física del prototipo.
