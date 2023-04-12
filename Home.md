@@ -117,7 +117,7 @@ _4.1 Diseño del diagrama de las conexiones eléctricas_
 
 Para la realización del código en OpenPLC se realiza en primer lugar un diagrama de las conexiones como guía a la hora de conectar el PLC a los diferentes componentes electrónicos, a continuación se muestra el diagrama usado.
 
-![Diagrama conexiones eléctricas](https://github.com/IsaacHeYe704/Parcial2Automatizacion_mandarinas/blob/bbb3fa1c98d899257d8b9c33345c14d39f3f9c3e/DiagramaCirdcuito.drawio.png)
+![Diagrama conexiones eléctricas](https://github.com/IsaacHeYe704/Parcial2Automatizacion_mandarinas/blob/8acf2cb560ff22f50c855f17101aae2cadd426e6/Diagramas_imagenes/Diagramadecircuito.jpeg)
 
 _4.2 Documentación y código OpenPLC_
 
