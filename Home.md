@@ -127,7 +127,7 @@ De igual manera se programo el sistema en la plataforma OpenPLC siguiendo el mis
 
 [Documentación OpenPLC.](https://github.com/IsaacHeYe704/Parcial2Automatizacion_mandarinas/blob/472da103f2fc9f82b025934e5e253474fad5658f/Documentaci%C3%B3n/documentacionOpenPLC.pdf)
 
-###** 5.	Prototipo físico**
+### ** 5.	Prototipo físico**
 
 El prototipo se construyo mediante la utilización de materiales como Arduino UNO que cumple el rol de un PLC, motorreductores los cuales mueven las bandas transportadoras, leds usados como indicadores lumínicos, cableado y conectores, un sensor de distancia infrarrojo HW201 el cual gracias a la calibración de distancias mediante su potenciómetro envía una señal al PLC cuando detecta un objeto, entre otros materiales de papelería para la estructura. El prototipo se construyo para ejemplificar la automatización de las diferentes líneas y bandas del proceso de empaquetado de mandarinas. Además, cuenta con un panel de control o controlador con botones para el control de start, pausa y restart del sistema ademas de los indicadores lumínicos. 
 
