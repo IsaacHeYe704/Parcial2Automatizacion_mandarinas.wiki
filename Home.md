@@ -13,21 +13,21 @@ La automatización de procesos se ha convertido en una herramienta clave para au
 
 Teniendo esto en cuenta se ha desarrollado la implementación de la automatización del proceso de empaque de mandarinas de exportación para la empresa Fruver1A S.A.
 
-## Proceso a automatizar: 
+## Proceso a automatizar
 
 Unos operarios reciben contenedores  con las  cosechas.  Seguido,  los  operarios colocan las mandarinas con  calidad  de  exportación  (sin manchas,  grandes) sobre  una primera banda  transportadora. Otros  operarios recogen las mandarinas de  la primera banda y las empacan dentro de cajas, de a 50 mandarinas cada una. Las cajas (vacías) están dispuestas sobre una  segunda banda  transportadora activada  de  forma  manual por  un  operario a  medida  que  se  van llenando las cajas para su posterior alistamiento y despacho. Las mandarinas que no son de exportación, pasan por un proceso similar para el consumo local. Con la automatización, se busca aumentar la producción con calidad de exportación a 100 cajas diarias.
 
 
-## Requerimientos del proyecto:
+## Requerimientos del proyecto
 
 A partir del proceso anteriormente descrito y la problemática planteada por Fruver1A S.A. Se realiza el levantamiento de requerimientos, donde se expresan los principales puntos a tener en cuenta a la hora de proponer una solución y diseñar el prototipo.
 
-|Identificación del requerimiento funcional|RF-1|
-|------------------------------------------|----|
-|Nombre|Automatización del proceso.|
-|Características|El sistema debe contar con sensores y actuadores.|
-|Descripción|El proceso debe estar debe contar con la mínima intervención humana, y se debe automatizar utilizando PLC, sensores y actuadores.|
-|Prioridad|Alta.|
+* |Identificación del requerimiento funcional|RF-1|
+* |------------------------------------------|----|
+* |Nombre|Automatización del proceso.|
+* |Características|El sistema debe contar con sensores y actuadores.|
+* |Descripción|El proceso debe estar debe contar con la mínima intervención humana, y se debe automatizar utilizando PLC, sensores y actuadores.|
+* |Prioridad|Alta.|
 
 |Identificación del requerimiento funcional|RF-2|
 |------------------------------------------|----|
