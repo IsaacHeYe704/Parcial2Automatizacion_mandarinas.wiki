@@ -74,6 +74,8 @@ Los siguientes pasos se llevaron a cabo para implementar el diseño de la soluci
 
 En el siguiente link se encuentra el código de codesys y su respectiva documentación: 
 
+[Proyecto Codesys](https://github.com/IsaacHeYe704/Parcial2Automatizacion_mandarinas/tree/main/codigos/codesysCodeProject)
+
 [documentación codesys](https://github.com/IsaacHeYe704/Parcial2Automatizacion_mandarinas/blob/b690ff967209b5dd5fd957d5c220edb168005fb6/Documentaci%C3%B3n/documentacionCodeSys.pdf)
 
  Se realizo una simulación del proceso basado en timers que se puede visualizar en el siguiente video:
