@@ -101,25 +101,21 @@ A continuación se muestra el diagrama de estados propuesto para identificar los
  
 ### **3. Diseño del sistema en CODESYS:**
 
-A partir de todo lo documentado anteriormente 
+Se ha desarrollado un sistema automatizado y simulado utilizando la plataforma CoDeSys y el lenguaje Ladder para satisfacer los requisitos identificados de la problemática planteada por Fruver 1A S.A. Este sistema incluye diferentes flujos anteriormente descritos, cada uno con estados, variables y eventos que garantizan el correcto funcionamiento del sistema. Además, se ha implementado una HMI (Interfaz humano-máquina) que permite la interacción con el usuario y la visualización de los estados y variables del sistema a través de indicadores y animaciones. La HMI también permite el inicio, paro y reinicio del sistema.
 
-[Proyecto Codesys](https://github.com/IsaacHeYe704/Parcial2Automatizacion_mandarinas/tree/main/codigos/codesysCodeProject)
+[Proyecto CoDeSys](https://github.com/IsaacHeYe704/Parcial2Automatizacion_mandarinas/tree/main/codigos/codesysCodeProject)
 
-[documentación codesys](https://github.com/IsaacHeYe704/Parcial2Automatizacion_mandarinas/blob/b690ff967209b5dd5fd957d5c220edb168005fb6/Documentaci%C3%B3n/documentacionCodeSys.pdf)
+[Documentación CoDeSys](https://github.com/IsaacHeYe704/Parcial2Automatizacion_mandarinas/blob/b690ff967209b5dd5fd957d5c220edb168005fb6/Documentaci%C3%B3n/documentacionCodeSys.pdf)
 
- Se realizo una simulación del proceso basado en timers que se puede visualizar en el siguiente video:
+La información presentada por la HMI tiene como objetivo lograr que a través de un entorno gráfico indican el estado de diversos procesos, variables y puntos en el tiempo mediante indicadores luminosos, botones y visualización de variables. Además, se puede observar el sistema diseñado mediante animaciones, iconos y colores. Dicha interface y su funcionamiento se puede visualizar en el siguiente video.
+
 [![Watch the video](https://github.com/IsaacHeYe704/Parcial2Automatizacion_mandarinas/blob/fdf5f933184604d0d2c71bbf330738f46dc190ea/imagenes/Hmi.png)](https://www.youtube.com/watch?v=1ccf6BKntxw&ab_channel=IsaacHerrera)
+  
+**### 4. Diseño del sistema PLC** 
 
+_4.1 Diseño del diagrama de las conexiones eléctricas_
 
-   
-
-
-
-
-
-4. Diseño del sistema PLC: 
-
-4.1 Diseño del diagrama de las conexiones eléctricas:
+Para la realización del código en OpenPLC se realiza en primer lugar un diagrama de las conexiones como guía a la hora de conectar el PLC a los diferentes componentes electrónicos, a continuación se muestra el diagrama usado.
 
 ![Diagrama conexiones eléctricas](https://github.com/IsaacHeYe704/Parcial2Automatizacion_mandarinas/blob/bbb3fa1c98d899257d8b9c33345c14d39f3f9c3e/DiagramaCirdcuito.drawio.png)
 
