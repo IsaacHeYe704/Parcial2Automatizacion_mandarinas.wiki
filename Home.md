@@ -94,8 +94,13 @@ En el siguiente link se encuentra el código de codesys y su respectiva document
 
 ![Diagrama conexiones eléctricas](https://github.com/IsaacHeYe704/Parcial2Automatizacion_mandarinas/blob/bbb3fa1c98d899257d8b9c33345c14d39f3f9c3e/DiagramaCirdcuito.drawio.png)
 
-4.2 Documentación y código Openplc: 
+4.2 Documentación y código OpenPLC: 
 
+En el siguiente link se encuentra el código de OpenPLC y su respectiva documentación:
+
+[Proyecto OpenPLC](https://github.com/IsaacHeYe704/Parcial2Automatizacion_mandarinas/tree/main/codigos/openPLCCodeProject)
+
+[documentación OpenPLC](Documentación/documentacionOpenPLC.pdf)
  
 
 5.	Prototipo físico: 
