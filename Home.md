@@ -22,13 +22,15 @@ Unos operarios reciben contenedores  con las  cosechas.  Seguido,  los  operario
 
 A partir del proceso anteriormente descrito y la problemática planteada por Fruver1A S.A. Se realiza el levantamiento de requerimientos, donde se expresan los principales puntos a tener en cuenta a la hora de proponer una solución y diseñar el prototipo.
 
-* |Identificación del requerimiento funcional|RF-1|
-* |------------------------------------------|----|
-* |Nombre|Automatización del proceso.|
-* |Características|El sistema debe contar con sensores y actuadores.|
-* |Descripción|El proceso debe estar debe contar con la mínima intervención humana, y se debe automatizar utilizando PLC, sensores y actuadores.|
-* |Prioridad|Alta.|
+* 
+|Identificación del requerimiento funcional|RF-1|
+|------------------------------------------|----|
+|Nombre|Automatización del proceso.|
+|Características|El sistema debe contar con sensores y actuadores.|
+|Descripción|El proceso debe estar debe contar con la mínima intervención humana, y se debe automatizar utilizando PLC, sensores y actuadores.|
+|Prioridad|Alta.|
 
+* 
 |Identificación del requerimiento funcional|RF-2|
 |------------------------------------------|----|
 |Nombre|Banda transportadora contador.|
@@ -36,6 +38,7 @@ A partir del proceso anteriormente descrito y la problemática planteada por Fru
 |Descripción|Se requieren dos banda transportadora para trasladar las mandarinas desde la zona de recepción hasta la zona de empaque y una que mueva la caja de la zona de empaque para traer una caja vacía.|
 |Prioridad|Alta.|
 
+* 
 |Identificación del requerimiento funcional|RF-3|
 |------------------------------------------|----|
 |Nombre|Sistema de conteo.|
@@ -43,6 +46,7 @@ A partir del proceso anteriormente descrito y la problemática planteada por Fru
 |Descripción| Se necesita un sistema de empaque automático que permita empacar un numero exacto de mandarinas por caja (50).|
 |Prioridad|Alta.|
 
+* 
 |Identificación del requerimiento funcional|RF-4|
 |------------------------------------------|----|
 |Nombre|Meta de producción.|
@@ -50,12 +54,14 @@ A partir del proceso anteriormente descrito y la problemática planteada por Fru
 |Descripción| Se necesita un sistema que cumpla con una meta de cajas de mandarinas al día (100). |
 |Prioridad|Alta.|
 
+* 
 |Identificación del requerimiento funcional|RF-5|
 |------------------------------------------|----|
 |Nombre|Sistema de activación de banda transportadora.|
 |Descripción|Se necesita un sistema para activar la banda transportadora de las mandarinas para transportarlas a la zona de empaque y que se detenga cuando la otra banda se active.|
 |Prioridad|Alta.|
 
+* 
 |Identificación del requerimiento funcional|RF-6|
 |------------------------------------------|----|
 |Nombre|Funcionamiento seguro e inmediato|
