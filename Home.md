@@ -63,12 +63,6 @@ Los siguientes pasos se llevaron a cabo para implementar el diseño de la soluci
 ![](https://github.com/IsaacHeYe704/Parcial2Automatizacion_mandarinas/blob/4e4aa3a7967416839cf74f4bc5ce2e802b1f39ec/diagramas/diagramaDeEstados.png)
 
 3. diseño de la logica lader
-
-**Definición de variables en CODESYS:**
-
-
-
-
  
 **Diseño del sistema en CODESYS:**
  Se realizo una simulación del proceso basado en timers que se puede visualizar en el siguiente video:
