@@ -86,7 +86,7 @@ Para la realización de la propuesta que da solución a la problemática, el equ
 
 Los siguientes pasos se llevaron a cabo para implementar el diseño de la solución:
 
-1.	Identificación de entradas, salidas y variables internas:
+### 1.	Identificación de entradas, salidas y variables internas:
 
 
 ![](https://github.com/IsaacHeYe704/Parcial2Automatizacion_mandarinas/blob/4e4aa3a7967416839cf74f4bc5ce2e802b1f39ec/diagramas/diagrama%20de%20variables.png)
