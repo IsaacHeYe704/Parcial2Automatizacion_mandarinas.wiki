@@ -72,7 +72,7 @@ Los siguientes pasos se llevaron a cabo para implementar el diseño de la soluci
  
 **Diseño del sistema en CODESYS:**
  Se realizo una simulación del proceso basado en timers que se puede visualizar en el siguiente video:
-[![Watch the video](https://github.com/IsaacHeYe704/Parcial2Automatizacion_mandarinas/blob/b01463c335bed146a7244f77323df0398248eff0/ModeloFisico.jpeg)](https://www.youtube.com/watch?v=1ccf6BKntxw&ab_channel=IsaacHerrera)
+[![Watch the video](https://github.com/IsaacHeYe704/Parcial2Automatizacion_mandarinas/blob/b2b0fe5f8b506c1dd51c1d21e23312327788b060/Hmi.png)](https://www.youtube.com/watch?v=1ccf6BKntxw&ab_channel=IsaacHerrera)
 
 
    
