@@ -1,6 +1,11 @@
-# Parcial 2 de automatización y control de procesos.
+# Parcial 2 Automatización y control de procesos.
 
-*Isaac Herrera, Nicolás Canchón, Laura Mayorga y Sebastián Rivera*
+##Equipo de trabajo
+
+* Juan Nicolás Canchón Medina
+* Isaac Herrera Yepes
+* Laura Valentina Mayorga Forero
+* Sebastián Rivera Martinez
 
 ## Introducción 
 
@@ -10,16 +15,18 @@ Teniendo esto en cuenta se ha desarrollado la implementación de la automatizaci
 
 ## Proceso a automatizar: 
 
-Unos operarios reciben contenedores  con las  cosechas.  Seguido,  los  operarios colocan las mandarinas con  calidad  de  exportación  (sin manchas,  grandes) sobre  una primera banda  transportadora. Otros  operarios recogen las mandarinas de  la primera banda y las empacan dentro de cajas, de a 50 mandarinas cada una. Las cajas(vacías)están dispuestas sobre una  segunda banda  transportadora activada  de  forma  manual por  un  operario a  medida  que  se  van llenando las cajas para su posterior alistamiento y despacho. Las mandarinas que no son de exportación, pasan por un proceso similar para el consumo local. Con la automatización, se busca aumentar la producción con calidad de exportación a 100 cajas diarias.
+Unos operarios reciben contenedores  con las  cosechas.  Seguido,  los  operarios colocan las mandarinas con  calidad  de  exportación  (sin manchas,  grandes) sobre  una primera banda  transportadora. Otros  operarios recogen las mandarinas de  la primera banda y las empacan dentro de cajas, de a 50 mandarinas cada una. Las cajas (vacías) están dispuestas sobre una  segunda banda  transportadora activada  de  forma  manual por  un  operario a  medida  que  se  van llenando las cajas para su posterior alistamiento y despacho. Las mandarinas que no son de exportación, pasan por un proceso similar para el consumo local. Con la automatización, se busca aumentar la producción con calidad de exportación a 100 cajas diarias.
 
 
 ## Requerimientos del proyecto:
+
+A partir del proceso anteriormente descrito y la problemática planteada por Fruver1A S.A. Se realiza el levantamiento de requerimientos, donde se expresan los principales puntos a tener en cuenta a la hora de proponer una solución y diseñar el prototipo.
 
 |Identificación del requerimiento funcional|RF-1|
 |------------------------------------------|----|
 |Nombre|Automatización del proceso.|
 |Características|El sistema debe contar con sensores y actuadores.|
-|Descripción|Automatizar el proceso utilizando PLC, sensores y actuadores.|
+|Descripción|El proceso debe estar debe contar con la mínima intervención humana, y se debe automatizar utilizando PLC, sensores y actuadores.|
 |Prioridad|Alta.|
 
 |Identificación del requerimiento funcional|RF-2|
@@ -33,27 +40,35 @@ Unos operarios reciben contenedores  con las  cosechas.  Seguido,  los  operario
 |------------------------------------------|----|
 |Nombre|Sistema de conteo.|
 |Características|El sistema debe contar las mandarinas en la caja actual.|
-|Descripción| Se necesita un sistema de empaque automático que permita empacar un numero exacto de mandarinas por caja. |
+|Descripción| Se necesita un sistema de empaque automático que permita empacar un numero exacto de mandarinas por caja (50).|
 |Prioridad|Alta.|
 
 |Identificación del requerimiento funcional|RF-4|
 |------------------------------------------|----|
-|Nombre|Sistema de activación de banda transportadora.|
-|Descripción|Se necesita un sistema para activar la banda transportadora de las mandarinas para transportarlas a la zona de empaque que se detenga cuando la otra banda se active.|
+|Nombre|Meta de producción.|
+|Características|El sistema debe aumentar la producción de cajas empaquetadas.|
+|Descripción| Se necesita un sistema que cumpla con una meta de cajas de mandarinas al día (100). |
 |Prioridad|Alta.|
 
 |Identificación del requerimiento funcional|RF-5|
+|------------------------------------------|----|
+|Nombre|Sistema de activación de banda transportadora.|
+|Descripción|Se necesita un sistema para activar la banda transportadora de las mandarinas para transportarlas a la zona de empaque y que se detenga cuando la otra banda se active.|
+|Prioridad|Alta.|
+
+|Identificación del requerimiento funcional|RF-6|
 |------------------------------------------|----|
 |Nombre|Funcionamiento seguro e inmediato|
 |Descripción|El botón de pausa debe estar diseñado para detener el proceso de manera inmediata y segura ante cualquier contingencia o problema que se presente durante la producción |
 |Prioridad|Alta.|
 
-## Acta de reunion y evaluacion:
-a continuación se puede acceder a las actas detalladas de las reuniones que se llevaron acabo:
+## Acta de reunión y evaluación:
 
-[Acta de reunion](https://github.com/IsaacHeYe704/Parcial2Automatizacion_mandarinas/blob/161c16feb0fb8e0144252cf61bd721b63e405ae5/Actas%20de%20reuniones/Acta%20de%20Reuni%C3%B3n.pdf)
+Para la realización de la propuesta que da solución a la problemática, el equipo de trabajo realizó diferentes reuniones donde se evaluaron los requerimientos del proyecto, se asignaron roles y tareas a cada integrante y posteriormente se evaluó la realización de las mismas y los pasos a seguir según la retroalimentación dada, como soporte de esto se crearon dos actas que se pueden consultar en los siguiente enlaces.
 
-[Acta de evaluación](https://github.com/IsaacHeYe704/Parcial2Automatizacion_mandarinas/blob/161c16feb0fb8e0144252cf61bd721b63e405ae5/Actas%20de%20reuniones/Acta%20de%20evaluaci%C3%B3n.pdf)
+* [Acta de reunión](https://github.com/IsaacHeYe704/Parcial2Automatizacion_mandarinas/blob/161c16feb0fb8e0144252cf61bd721b63e405ae5/Actas%20de%20reuniones/Acta%20de%20Reuni%C3%B3n.pdf)
+
+* [Acta de evaluación](https://github.com/IsaacHeYe704/Parcial2Automatizacion_mandarinas/blob/161c16feb0fb8e0144252cf61bd721b63e405ae5/Actas%20de%20reuniones/Acta%20de%20evaluaci%C3%B3n.pdf)
 
 ## Etapas del diseño
 
